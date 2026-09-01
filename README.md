@@ -66,10 +66,4 @@ To run this project locally or in production, you must configure the following e
    ```
    The API will be accessible at `http://localhost:8080`.
 
-## 📦 Deployment
 
-This backend is pre-configured for automated deployment on Render using Docker. 
-1. Connect the repository to Render.
-2. Select **Docker** as the runtime environment.
-3. Add the required environment variables in the Render dashboard.
-4. Deploy!
